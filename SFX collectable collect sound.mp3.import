@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dct8kg0ny5vio"
+path="res://.godot/imported/SFX collectable collect sound.mp3-267ff3b97425feda374b86e3fb244946.mp3str"
+
+[deps]
+
+source_file="res://Key/SFX collectable collect sound.mp3"
+dest_files=["res://.godot/imported/SFX collectable collect sound.mp3-267ff3b97425feda374b86e3fb244946.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
